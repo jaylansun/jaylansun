@@ -2,7 +2,7 @@
 
 **AI Agent 全栈开发者** · [English](./README.en.md) · [全部仓库](https://github.com/jaylansun?tab=repositories) · [交流](https://github.com/jaylansun/jaylansun/issues)
 
-我用 Python 写后端服务和 Agent 工作流，用 TypeScript 做 Web 和桌面应用。
+我用 Java 和 Spring Boot 开发业务系统，用 Python 和 FastAPI 构建 Agent 服务，也用 TypeScript 做 Web 和桌面客户端。
 
 从清理磁盘到核对发票，我都希望用户在点下「确认」之前，能看清**建议从哪来，操作会改动什么**。
 
@@ -38,10 +38,32 @@ DiskMori 按项目统计依赖和构建产物的占用，也能按原始标题�
   </tr>
 </table>
 
-## 常用技术
+## 技术栈
 
-**Agent 与检索**　`LangGraph` `LangChain` `Chroma` `MCP` `ACP`
+**后端开发**
 
-**后端与数据**　`Python` `FastAPI` `PostgreSQL` `SQLite` `Docker`
+<p>
+  <img src="./assets/tech/java.svg" alt="Java, Spring Boot">
+  <img src="./assets/tech/python.svg" alt="Python, FastAPI">
+</p>
 
-**Web 与桌面**　`TypeScript` `Vue 3` `React` `Tauri` `Rust` `AppKit`
+**AI 应用**
+
+<p>
+  <img src="./assets/tech/agents.svg" alt="LangChain, LangGraph">
+  <img src="./assets/tech/protocols.svg" alt="RAG, MCP, ACP">
+</p>
+
+**前端与客户端**
+
+<p>
+  <img src="./assets/tech/web.svg" alt="TypeScript, Vue 3, React">
+  <img src="./assets/tech/desktop.svg" alt="Tauri, Rust, AppKit">
+</p>
+
+**数据与部署**
+
+<p>
+  <img src="./assets/tech/storage.svg" alt="PostgreSQL, SQLite, Chroma">
+  <img src="./assets/tech/delivery.svg" alt="Docker, GitHub Actions">
+</p>

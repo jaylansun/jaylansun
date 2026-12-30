@@ -2,7 +2,7 @@
 
 **Full-stack AI engineer** · [中文](./README.md) · [All repositories](https://github.com/jaylansun?tab=repositories) · [Get in touch](https://github.com/jaylansun/jaylansun/issues)
 
-I use Python for backend services and agent workflows, and TypeScript for web and desktop apps.
+I build business applications with Java and Spring Boot, agent services with Python and FastAPI, and web and desktop clients with TypeScript.
 
 Whether you’re cleaning up a disk or checking an invoice, you should be able to see **where a suggestion came from and what will change** before you click Confirm.
 
@@ -27,7 +27,7 @@ DiskMori lets you find Codex and Claude Code sessions by their original titles a
       <p><strong><a href="https://github.com/jaylansun/DevPilot">DevPilot</a> · Project planning</strong></p>
       <a href="https://github.com/jaylansun/DevPilot/blob/main/docs/day12-approvals.md"><img width="100%" src="./assets/planning.en.svg" alt="Draft tasks from requirements, then add them to the board after approval"></a>
       <p>An agent checks the board against project requirements and drafts missing tasks with acceptance criteria. Reviewers can check the sources and edit the plan before approving it.</p>
-      <a href="https://github.com/jaylansun/DevPilot/blob/main/docs/day12-approvals.md">How approvals resume →</a>
+      <a href="https://github.com/jaylansun/DevPilot/blob/main/docs/day12-approvals.md">Explore the approval workflow →</a>
     </td>
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/jaylansun/procure-reconcile">procure-reconcile</a> · Invoice checks</strong></p>
@@ -38,10 +38,32 @@ DiskMori lets you find Codex and Claude Code sessions by their original titles a
   </tr>
 </table>
 
-## Tools I use
+## Tech stack
 
-**Agents & retrieval**　`LangGraph` `LangChain` `Chroma` `MCP` `ACP`
+**Backend development**
 
-**Backend & data**　`Python` `FastAPI` `PostgreSQL` `SQLite` `Docker`
+<p>
+  <img src="./assets/tech/java.svg" alt="Java, Spring Boot">
+  <img src="./assets/tech/python.svg" alt="Python, FastAPI">
+</p>
 
-**Web & desktop**　`TypeScript` `Vue 3` `React` `Tauri` `Rust` `AppKit`
+**AI applications**
+
+<p>
+  <img src="./assets/tech/agents.svg" alt="LangChain, LangGraph">
+  <img src="./assets/tech/protocols.svg" alt="RAG, MCP, ACP">
+</p>
+
+**Frontend & desktop**
+
+<p>
+  <img src="./assets/tech/web.svg" alt="TypeScript, Vue 3, React">
+  <img src="./assets/tech/desktop.svg" alt="Tauri, Rust, AppKit">
+</p>
+
+**Data & deployment**
+
+<p>
+  <img src="./assets/tech/storage.svg" alt="PostgreSQL, SQLite, Chroma">
+  <img src="./assets/tech/delivery.svg" alt="Docker, GitHub Actions">
+</p>
